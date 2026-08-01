@@ -1,0 +1,2 @@
+"""Modular eye tracking package."""
+
